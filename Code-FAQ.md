@@ -10,7 +10,7 @@
 
 # Testing
 
-* Why minitest instead of rspec?
+* Why minitest/fixtures instead of rspec/factorybot?
 * What is the testing strategy for frontend code?
 
 
