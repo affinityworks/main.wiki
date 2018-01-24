@@ -19,6 +19,16 @@
 
 ### What is the overall structure of the platform
 ### What is the purpose of react on rails
+Rails has an assets pipeline, it was simple and handled basic things.
+
+When people started using webpack and other code bundling tools, it was an issue working on rails applications that handle front-end logic with tools like react, vue or angular because of the way those projects defined dependencies.
+
+Now, you are able to have the rails assets pipeline "understand" those dependencies and build appropriately the js that is served in the web application.
+
+It takes some time to get used to, but newer versions of rails comes with this in place by default. So it should get easier, and easier with time to get used to it.  - Arnol
+
+
+
 ### How do we use Action Cable
 ### How do we use resque and background jobs in general
 ### What work is Roar doing
