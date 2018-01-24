@@ -18,7 +18,7 @@
 
 
 ### What is the overall structure of the platform
-### What is the purpose of react-on-rails
+### What is the purpose of react on rails
 ### How do we use Action Cable
 ### How do we use resque and background jobs in general
 ### What work is Roar doing
