@@ -1,6 +1,6 @@
 # Architecture
 
-* What is the overall architecture of the platform? [link](#overallstructure)
+* What is the overall architecture of the platform? [link](#what-is-the-overall-structure-of-the-platform)
 * What is the purpose of react-on-rails?
 * How do we use Action Cable?
 * How do we use resque and background jobs in general?
@@ -14,3 +14,4 @@
 
 
 # overallstructure
+### What is the overall structure of the platform
