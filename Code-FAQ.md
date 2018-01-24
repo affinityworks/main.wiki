@@ -6,6 +6,7 @@
 * [How do we use resque and background jobs in general?](#how-do-we-use-resque-and-background-jobs-in-general)
 * [What work is Roar doing?](#what-work-is-roar-doing)
 * [The app's data model is heavily dependent on Action Network's API. Any gotchas there?](#the-app\'s-data-model-is-heavily-dependent-on-action-network\'s-api\.-any-gotchas-there)
+* Does the architecture provide any systematic way to distinguish what data is and is not synced to ActionNetwork? (Eg: a module that is always included in models that are synced, and never mixed in to ones that should not? Or a decorator that always wraps synced classes? Etc...)
 
 # Testing
 
