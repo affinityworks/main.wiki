@@ -19,6 +19,9 @@
 
 
 ### What is the overall structure of the platform
+Database ERD
+[erd.pdf](https://github.com/affinityworks/main/files/1678349/erd.pdf)
+
 ### What is the purpose of react on rails
 Rails has an assets pipeline, it was simple and handled basic things.
 
