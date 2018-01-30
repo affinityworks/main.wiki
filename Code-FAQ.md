@@ -20,6 +20,7 @@
 
 ### What is the overall structure of the platform
 Database ERD
+![erd](https://user-images.githubusercontent.com/763752/35577213-fc0e9210-05ae-11e8-8351-4621a6a06d6a.png)
 [erd.pdf](https://github.com/affinityworks/main/files/1678349/erd.pdf)
 
 ### What is the purpose of react on rails
